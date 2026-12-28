@@ -59,11 +59,18 @@ I'm passionate about learning new technologies and turning ideas into practical 
 
 ---
 
-# 📈 Contribution Graph:
+
+---
+
+## 🧊 3D Contribution Calendar
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reenasoni1757&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://github-readme-3d-contrib.vercel.app/api?username=reenasoni1757"
+       alt="3D Contribution Calendar"
+       width="100%" />
 </p>
+
+---
 
 ---
 
