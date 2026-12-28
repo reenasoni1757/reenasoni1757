@@ -74,8 +74,13 @@
 
 ## 🔥 GitHub Streak
 
+
+<h2>📊 GitHub Statistics</h2>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=reenasoni1757&theme=tokyonight" />
+  <img width="32%" src="https://github-readme-stats.vercel.app/api?username=reenasoni1757&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="32%" src="https://github-readme-streak-stats.herokuapp.com/?user=reenasoni1757&theme=tokyonight&hide_border=true" />
+  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reenasoni1757&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
