@@ -65,10 +65,27 @@
 
 ## 📊 GitHub Statistics
 
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=reenasoni1757&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reenasoni1757&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=reenasoni1757&show_icons=true&theme=tokyonight&include_all_commits=true" width="500"/>
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=reenasoni1757&theme=tokyonight&mode=weekly" width="500"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reenasoni1757&layout=compact&theme=tokyonight" width="500"/>
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=reenasoni1757&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+</p>
+
 
 ---
 
