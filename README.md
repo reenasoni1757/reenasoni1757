@@ -45,44 +45,37 @@
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
-</p>
-
-### AI & Machine Learning
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,keras" />
-</p>
-
-### Data Analysis & Visualization
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" />
-</p>
-
-### Tools & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,tensorflow,pytorch,git,github,vscode,jupyter" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 🚀 Featured Projects
+
+| Project | Technology |
+|---|---|
+| [AML-code](https://github.com/reenasoni1757/AML-code) | Python |
+| [PneumoVision AI](https://github.com/reenasoni1757/PneumoVision-AI-Project) | Python |
+| [Excel Dashboard](https://github.com/reenasoni1757/Excel-Dashboard--miniProject) | Excel |
+| [PostgreSQL Practice](https://github.com/reenasoni1757/PostgreSQL-SQL-Practice) | PostgreSQL |
+| [SQL Project](https://github.com/reenasoni1757/SQL-Project) | SQL |
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=reenasoni1757&show_icons=true&theme=tokyonight&include_all_commits=true" width="500"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=reenasoni1757&show_icons=true&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reenasoni1757&layout=compact&theme=tokyonight" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=reenasoni1757&theme=tokyonight" width="500"/>
-</p>
+---
+
+## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reenasoni1757&layout=compact&theme=tokyonight" width="500"/>
+  <img src="https://streak-stats.demolab.com?user=reenasoni1757&theme=tokyonight" />
 </p>
 
 ---
@@ -90,7 +83,7 @@
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reenasoni1757&theme=tokyo-night&area=true&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reenasoni1757&theme=tokyo-night&area=true" />
 </p>
 
 ---
@@ -98,5 +91,22 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=reenasoni1757&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=reenasoni1757&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
+
+---
+
+## 📚 Currently Learning
+
+- Python Programming
+- Machine Learning Algorithms
+- Deep Learning
+- Natural Language Processing
+- Data Science
+- Problem Solving with LeetCode
+
+---
+
+<h3 align="center">✨ Consistency is the key to success! ✨</h3>
+
+<h3 align="center">💙 Thanks for visiting my profile!</h3>
