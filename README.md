@@ -64,12 +64,7 @@ I'm passionate about learning new technologies and turning ideas into practical 
 
 ## 🧊 3D Contribution Calendar
 
-<p align="center">
-  <img src="https://github-readme-3d-contrib.vercel.app/api?username=reenasoni1757"
-       alt="3D Contribution Calendar"
-       width="100%" />
-</p>
-
+![](./profile-3d-contrib/profile-green-animate.svg)
 ---
 
 ---
