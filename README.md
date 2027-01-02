@@ -58,14 +58,35 @@ I'm passionate about learning new technologies and turning ideas into practical 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=reenasoni1757&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+## 🧩 LEETCODE JOURNEY
 
+<div align="center">
+
+<a href="https://leetcode.com/u/svD0cC0VPT/">
+
+<img src="https://img.shields.io/badge/LeetCode-svD0cC0VPT-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+
+</a>
+
+<br/><br/>
+
+<img src="https://leetcard.jacoblin.cool/svD0cC0VPT?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="80%"/>
+
+</div>
 
 ---
 
 ## 🧊 3D Contribution Calendar
 
-![](./profile-3d-contrib/profile-green-animate.svg)
----
+<h2 align="center">3D Contribution Calendar</h2>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg"
+       width="100%"
+       alt="Reena's 3D GitHub Contribution Calendar"/>
+</div>
+
+<div align="center">
 
 ---
 
